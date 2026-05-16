@@ -60,7 +60,7 @@ The enrollments table connects students and courses using foreign keys.
 1. Clone the repository:
 
 ```bash id="8fe02u"
-git clone https://github.com/yourusername/student-management-system.git
+git clone https://github.com/SamureYco/Student-Management-System
 ```
 
 2. Open the project folder in VS Code.
@@ -92,14 +92,14 @@ Average Age: 24.5
 ## Video Demonstration
 
 YouTube Video Link:
-https://youtu.be/your-video-link
+https://youtu.be/q6HEv9dqON4
 
 ---
 
 ## GitHub Repository
 
 GitHub Repository Link:
-https://github.com/yourusername/student-management-system
+https://github.com/SamureYco/Student-Management-System
 
 ---
 
